@@ -1,0 +1,31 @@
+tvb_env/
+__pycache__/
+*.pyc
+.DS_Store
+*.html
+!VEP_Clinical_Report.html
+simulation_output/
+.ipynb_checkpoints/
+
+# Data files (too large)
+data/
+*.html
+checkpoint.npz
+upenn_sample.png
+
+# Python environment
+tvb_env/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.html
+data/
+checkpoint.npz
+tvb_env/
+upenn_sample.png
+VEP_Clinical_Report.html
